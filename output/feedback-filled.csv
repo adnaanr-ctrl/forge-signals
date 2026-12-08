@@ -1,0 +1,11 @@
+message,area,type_priority,check
+"Rider asked me to pay again in cash even though I had already paid on the app. Aundh.","Aundh, Pune","Complaint · P1","OK"
+"Order never came but the app says delivered. Hinjewadi phase 2.","Hinjewadi, Pune","Complaint · P1","OK"
+"Rider cancelled twice before someone finally came, 50 minutes in total. Yelahanka.","Yelahanka, Bengaluru","Complaint · P1","OK"
+"Please add a Kannada language option in the app. Hebbal.","Hebbal, Bengaluru","Idea · P3","OK"
+"Is delivery available near Trinity? Planning a party for 30 people.","Unknown","Question · P3","OK"
+"Rider was on his phone while driving and nearly hit my car. Viman Nagar.","Viman Nagar, Pune","Complaint · P1","OK"
+"Great packaging today, nothing broke! Koramangala 6th block.","Koramangala, Bengaluru","Feedback · P3","OK"
+"Delivery took 30 minutes near East Street, MG Road. Not great.","MG Road, Pune","Complaint · P2","OK"
+"Order was 3 minutes late in Wakad, no other issue. Just telling you.","Wakad, Pune","Complaint · P1","FLAG: Unsure type. Mild lateness, 'just telling you'; Feedback · P3 or Complaint · P1?"
+"A stray dog tore open the bag you left outside my flat. Please ring the bell next time. Jayanagar.","Jayanagar, Bengaluru","Complaint · P2","OK"
